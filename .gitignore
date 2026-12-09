@@ -1,0 +1,27 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backups & temp files
+*.bak
+*.tmp
+
+# Strictly exclude secrets, credentials, keys, and local env files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*secrets*
+*credential*
+*credentials*
+*token*
+oauth*.json
+google_accounts.json
+id_rsa*
+id_ed25519*
